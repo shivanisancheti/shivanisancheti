@@ -66,7 +66,7 @@ A well-known institute with a strong offline reputation but no online presence. 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shivani-sancheti-smm)
 
 📧 [your email here]
-
+digitalmarketingbotss@gmail.com
 ---
 
 *Available for website projects — small business websites, landing pages and Google Business Profile setup.*
